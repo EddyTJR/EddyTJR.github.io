@@ -1,16 +1,97 @@
 <!DOCTYPE html>
-<html>
-<p>This is my first webpage Eddy Trochez</p>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eddy Trochez</title>
+<link rel="stylesheet" href="vendor/liquid-glass/glass.css">
+<style>
+  body { margin: 0; font: 18px/1.5 system-ui, -apple-system, sans-serif; color: #1a1a1a; background: #FAF7F2; }
+  a { color: inherit; }
+
+  /* Glass panels: the library's canvas sits behind the panel's own content */
+  [data-glass] { position: relative; isolation: isolate; border-radius: 24px; }
+  [data-glass] > .glass-container { position: absolute; inset: 0; padding: 0; z-index: -1; }
+  /* Until the glass is ready (or if WebGL is off), a solid frosted fallback keeps text readable */
+  [data-glass]:not(.glass-on) { background: rgba(250, 247, 242, 0.85); backdrop-filter: blur(8px); }
+
+  .site-nav { position: fixed; top: 16px; left: 50%; transform: translateX(-50%); z-index: 10;
+    display: flex; gap: 28px; align-items: center; padding: 12px 28px; border-radius: 999px;
+    width: max-content; max-width: calc(100% - 32px); }
+  .site-nav a { text-decoration: none; font-weight: 600; padding: 8px 4px; }
+  .site-nav .brand { margin-right: auto; font-size: 20px; }
+
+  .hero { min-height: 70vh; padding: 140px 24px 48px; box-sizing: border-box;
+    background: url(landscape.jpg) center / cover; display: flex; align-items: flex-end; }
+  .hero-card { padding: 24px 28px; max-width: 640px; background: #FAF7F2; border-radius: 24px; }
+  .hero h1 { margin: 0 0 8px; font-size: clamp(32px, 5vw, 48px); line-height: 1.1; }
+  .hero p { margin: 0; }
+
+  .pricing { padding: 72px 24px; background: url(pattern.png) 0 0 / 300px; }
+  .pricing h2 { text-align: center; font-size: 36px; margin: 0 0 32px; }
+  .pricing h2 span { background: #FAF7F2; padding: 4px 16px; border-radius: 12px; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; max-width: 1000px; margin: 0 auto; }
+  .plan { padding: 28px; }
+  .plan h3 { margin: 0; font-size: 24px; }
+  .plan .price { font-size: 40px; font-weight: 700; margin: 8px 0 12px; }
+  .plan ul { padding-left: 20px; margin: 0; }
+
+  .work { padding: 56px 24px; max-width: 900px; margin: 0 auto; }
+  .work li { margin: 8px 0; }
+</style>
+</head>
 <body>
-<img src="landscape.jpg" height="400">
-<h1>This my Intro to New Media page.</h1>
-<p>From this page you can access all my homework for HUW 112</p>
-<ul>
-<li><a href="alterego.html">Here is a link to my Alter Ego Potrait</a></li>
-<li><a href="pattern.html">Here is a link to my Pattern</a></li>
-<li><a href="finalillus.html">Here is a link to my Color Study</a></li>
-<li><a href="film.html">Here is a link to my film</a></li>
-<li><a href="Figma.html">Here is a link to my Zara redesign</a></li>
-  
+
+<nav class="site-nav" data-glass="pill">
+  <a class="brand" href="index.html">Eddy Trochez</a>
+  <a href="#work">Work</a>
+  <a href="#pricing">Pricing</a>
+  <a href="Figma.html">Figma</a>
+</nav>
+
+<header class="hero">
+  <div class="hero-card">
+    <p>This is my first webpage, Eddy Trochez</p>
+    <h1>This my Intro to New Media page.</h1>
+    <p>From this page you can access all my homework for HUW 112</p>
+  </div>
+</header>
+
+<!-- SAMPLE PRICES: replace with your real plans before publishing -->
+<section class="pricing" id="pricing">
+  <h2><span>Pricing</span></h2>
+  <div class="plans">
+    <article class="plan" data-glass>
+      <h3>Sketch</h3>
+      <p class="price">$49</p>
+      <ul><li>One illustration</li><li>Two rounds of edits</li></ul>
+    </article>
+    <article class="plan" data-glass>
+      <h3>Project</h3>
+      <p class="price">$149</p>
+      <ul><li>Up to four pieces</li><li>Source files</li><li>Unlimited edits</li></ul>
+    </article>
+    <article class="plan" data-glass>
+      <h3>Brand kit</h3>
+      <p class="price">$399</p>
+      <ul><li>Logo and colour palette</li><li>Social templates</li><li>Style guide</li></ul>
+    </article>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <h2>My homework</h2>
+  <ul>
+    <li><a href="alterego.html">Here is a link to my Alter Ego Potrait</a></li>
+    <li><a href="pattern.html">Here is a link to my Pattern</a></li>
+    <li><a href="finalillus.html">Here is a link to my Color Study</a></li>
+    <li><a href="film.html">Here is a link to my film</a></li>
+    <li><a href="Figma.html">Here is a link to my Zara redesign</a></li>
+  </ul>
+</section>
+
+<script src="vendor/html2canvas.min.js"></script>
+<script src="vendor/liquid-glass/container.js"></script>
+<script src="glass.js"></script>
 </body>
 </html>
