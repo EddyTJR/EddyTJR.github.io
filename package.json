@@ -1,0 +1,33 @@
+{
+  "name": "eddytjr.github.io",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "build": "esbuild hero-gradient.jsx --bundle --minify --format=esm --jsx=automatic --define:process.env.NODE_ENV='\"production\"' --outfile=hero-gradient.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EddyTJR/eddytjr.github.io.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EddyTJR/eddytjr.github.io/issues"
+  },
+  "homepage": "https://github.com/EddyTJR/eddytjr.github.io#readme",
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@shadergradient/react": "^2.4.20",
+    "camera-controls": "^3.1.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "~0.186.1",
+    "three-stdlib": "^2.36.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "private": true
+}

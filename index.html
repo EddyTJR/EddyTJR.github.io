@@ -1,10 +1,24 @@
 <!DOCTYPE html>
 <html>
-<p>This is my first webpage Eddy Trochez</p>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { margin: 0; }
+  .hero { position: relative; overflow: hidden; padding: 96px 24px; background: #FAF7F2; }
+  .hero > :not(#hero-gradient) { position: relative; }
+  #hero-gradient { position: absolute; inset: 0; pointer-events: none; }
+  .hero img { max-width: 100%; height: auto; }
+</style>
+<script type="module" src="hero-gradient.js"></script>
+</head>
 <body>
-<img src="landscape.jpg" height="400">
+<header class="hero">
+<div id="hero-gradient" aria-hidden="true"></div>
+<p>This is my first webpage Eddy Trochez</p>
 <h1>This my Intro to New Media page.</h1>
 <p>From this page you can access all my homework for HUW 112</p>
+</header>
+<img src="landscape.jpg" height="400" alt="">
 <ul>
 <li><a href="alterego.html">Here is a link to my Alter Ego Potrait</a></li>
 <li><a href="pattern.html">Here is a link to my Pattern</a></li>
