@@ -1,7 +1,7 @@
 // Turns every [data-glass] element into a liquid-glass panel (dashersw/liquid-glass-js Container).
 // data-glass="pill" gives a capsule; anything else is a rounded rectangle.
 window.glassControls = { blurRadius: 4 } // read when each panel is created
-const GLASS_TINT = 0.65 // white tint over the blur; keeps dark text readable on any backdrop
+const GLASS_TINT = 0.8 // white tint over the blur; keeps dark text readable on any backdrop
 
 ;(async () => {
   const panels = [...document.querySelectorAll('[data-glass]')]
